@@ -1,0 +1,6 @@
+{
+  "name": "NEXA",
+  "description": "NEXA 3D AI Companion Studio featuring articulated real-time 3D characters, GLB model import, voice interaction with lip-sync, floating companion mode, and Gemini AI conversation and screen understanding.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
